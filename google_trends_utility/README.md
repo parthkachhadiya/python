@@ -6,6 +6,8 @@ This utility allows you to fetch Google Trends data for different keywords acros
 
 - **Fetch Interest by Region**: Get global interest comparison for keywords across all countries.
 - **Fetch Interest Over Time for Specific Locations**: Get detailed historical data for specific countries or regions.
+- **Proxy Support**: Load proxies from `proxies.csv` to avoid rate limiting.
+- **Retry Mechanism**: Automatically retries with a different proxy if a request fails (e.g., due to a 429 error).
 - **Automatic CSV Export**: Saves results directly to CSV files for easy analysis.
 
 ## Requirements
@@ -18,6 +20,18 @@ This utility allows you to fetch Google Trends data for different keywords acros
 
 ```bash
 pip install pytrends pandas
+```
+
+## Proxies Configuration
+
+Create a `proxies.csv` file in the root directory (or where you run the script). Add one proxy per line in the following format:
+- `http://host:port`
+- `http://user:pass@host:port`
+
+Example `proxies.csv`:
+```
+http://10.10.1.10:8000
+http://user:pass@10.10.1.11:8000
 ```
 
 ## Usage
