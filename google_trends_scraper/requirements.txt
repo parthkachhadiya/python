@@ -1,0 +1,6 @@
+selenium
+selenium-wire
+pandas
+blinker<1.8.0
+setuptools<70.0.0
+webdriver-manager
